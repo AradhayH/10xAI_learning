@@ -1,0 +1,51 @@
+# =========================
+# Python Core
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# Environments
+# =========================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================
+# Testing & Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+*.py,cover
+
+# =========================
+# Type Checking & Linting
+# =========================
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Application Logs & Data
+# =========================
+*.log
+app.log
+app_errors.log
+
+# Note: If your dataset.csv is just a tiny sample file for testing, 
+# you can commit it. If it becomes a massive real dataset, uncomment the line below:
+# *.csv 
+
+# =========================
+# OS Specific
+# =========================
+.DS_Store
+Thumbs.db

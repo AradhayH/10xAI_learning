@@ -1,0 +1,2 @@
+MINI PROJECT: Production Python CLI Tool
+Build a CLI tool using Click or Typer that processes a CSV of text data with concurrent workers (asyncio + semaphore), validates each row with Pydantic, logs errors with structured logging (loguru), and has 90%+ test coverage with pytest. Demonstrates: async patterns, Pydantic validation, testing, and code quality tooling.s

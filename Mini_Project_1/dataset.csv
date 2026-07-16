@@ -1,0 +1,7 @@
+id,text_content,category,priority
+101,The app keeps crashing on the login screen.,support,5
+102,,feedback,2
+103,I want to upgrade my account.,billing,3
+104,Great service thank you!,feedback,low
+105,Where is my invoice?,billing,4
+106,Button is blue instead of red.,UI_issue,2
