@@ -4,3 +4,6 @@
 
 
 18th-July-2026 - Today I am learning about FastAPI, I am learning about routing and the different routing methodlogies, i also learnt about streaming and chunking sharing of data, i learnt about using cors and logging, i learnt about using Depends() to get prerequisites and dependencies. Then i learnt about the lifespan where we have to look at the start and end of application using asynccontextmanager, i also learnt about backgroundtasks and celery to manage other tasks while processes run. The mini project is yet to be created.s
+
+
+19th-July-2026 - Today I continued studying FastAPI, I looked into testing and OpenAI - which is actually the docs of creating APIs, but i think i need to study fastAPI again, so i will continue doing that and create a project o have better understanding
